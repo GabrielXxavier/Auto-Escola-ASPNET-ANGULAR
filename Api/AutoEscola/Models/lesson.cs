@@ -7,11 +7,11 @@ public partial class lesson
 {
     public Guid id { get; set; }
 
-    public DateOnly initial_date { get; set; }
+    public DateTime initial_date { get; set; }
 
-    public DateOnly? completion_date { get; set; }
+    public DateTime? completion_date { get; set; }
 
-    public DateOnly? total_time { get; set; }
+    public DateTime? total_time { get; set; }
 
     public Guid? instructor { get; set; }
 

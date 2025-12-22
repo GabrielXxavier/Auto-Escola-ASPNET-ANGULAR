@@ -1,15 +1,14 @@
 ﻿
 using AutoEscola.Application.Dtos;
+using AutoEscola.Application.Interfaces;
 using AutoEscola.Domain.Models;
 using AutoEscola.Infra.Data.Repository.Interfaces;
-
-
+using AutoEscola.Models;
 using Microsoft.IdentityModel.Tokens;
-using System.Text;
+using System.Data;
 using System.IdentityModel.Tokens.Jwt;
 using System.Security.Claims;
-using System.Data;
-using AutoEscola.Application.Interfaces;
+using System.Text;
 
 namespace AutoEscola.Application.Services.Externals
 {
@@ -57,13 +56,14 @@ namespace AutoEscola.Application.Services.Externals
                 {
                     new Claim(type: ClaimTypes.NameIdentifier, value: userDb.Id.ToString()),
                     new Claim(type: ClaimTypes.Role, value: userDb.Role.ToString()),
-                    new Claim(type: ClaimTypes.Email, value: userDb.Email)
+                    new Claim(type: ClaimTypes.Email, value: userDb.Email),
+                    new Claim(type: ClaimTypes.Name, value: userDb.Name)
                 },
                 expires: DateTime.Now.AddDays(30),
                 signingCredentials: signinCredentials
-            );  
+            );
 
-            var token = new JwtSecurityTokenHandler().WriteToken(tokenOptions);
+            var token = this.GenerateToken(userDb);
 
             return new ResponseModel<string>
             {
@@ -72,6 +72,29 @@ namespace AutoEscola.Application.Services.Externals
                 Status = true
 
             };
+        }
+
+        public string GenerateToken(User user)
+        {
+            var secretKey = new SymmetricSecurityKey(Encoding.UTF8.GetBytes("logitecredraagonacerfaleniphone12promax"));
+            var issuer = "http://localhost:4200/auth";
+            var audience = "gabrielzinhoDoGrau";
+            var signinCredentials = new SigningCredentials(secretKey, SecurityAlgorithms.HmacSha256);
+
+            var tokenOptions = new JwtSecurityToken(
+                issuer: issuer,
+                audience: audience,
+                claims: new[]
+                {
+                    new Claim(type: ClaimTypes.NameIdentifier, value: user.Id.ToString()),
+                    new Claim(type: ClaimTypes.Role, value: user.Role.ToString()),
+                    new Claim(type: ClaimTypes.Email, value: user.Email)
+                },
+                expires: DateTime.Now.AddDays(30),
+                signingCredentials: signinCredentials
+            );
+
+            return new JwtSecurityTokenHandler().WriteToken(tokenOptions);
         }
     }
 }

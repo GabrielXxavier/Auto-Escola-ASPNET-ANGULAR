@@ -11,11 +11,11 @@ public partial class user_lesson
 
     public Guid lesson { get; set; }
 
-    public DateOnly initial_view_date { get; set; }
+    public DateTime initial_view_date { get; set; }
 
-    public DateOnly? completion_view_date { get; set; }
+    public DateTime? completion_view_date { get; set; }
 
-    public DateOnly? total_time_watched { get; set; }
+    public DateTime? total_time_watched { get; set; }
 
     public virtual lesson lessonNavigation { get; set; } = null!;
 

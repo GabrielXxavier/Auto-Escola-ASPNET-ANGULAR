@@ -8,7 +8,7 @@ public partial class Order
 {
     public Guid Id { get; set; }
 
-    public DateOnly? DateCreated { get; set; }
+    public DateTime? DateCreated { get; set; }
 
     public string Status { get; set; }
 

@@ -19,7 +19,7 @@ public class User
 
     public string Cpf {  get; set; } = null!;
 
-    public string Role { get; set; } = "Student";
+    public string Role { get; set; } = "User";
 
     public string Phone {  get; set; } = null!;
 

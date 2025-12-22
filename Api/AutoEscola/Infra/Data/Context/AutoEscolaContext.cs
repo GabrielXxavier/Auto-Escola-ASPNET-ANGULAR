@@ -4,6 +4,7 @@ using AutoEscola.Domain.Models;
 using Microsoft.EntityFrameworkCore;
 using AutoEscola.Domain.Models;
 using AutoEscola.Domain.Models.Enums;
+using AutoEscola.Domain.Entities;
 
 namespace AutoEscola.Infra.Data.Context;
 
@@ -33,6 +34,12 @@ public partial class AutoEscolaContext : DbContext
     public virtual DbSet<User> User { get; set; }
 
     public virtual DbSet<UserLesson> UserLessons { get; set; }
+
+    public virtual DbSet<ClassDriving> Classes { get; set; }
+
+    public virtual DbSet<ClassStudent> ClassStudents { get; set; }
+
+    public virtual DbSet<ClassTeacher> ClassTeachers { get; set; }
 
     protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
 #warning To protect potentially sensitive information in your connection string, you should move it out of source code. You can avoid scaffolding the connection string by using the Name= syntax to read it from configuration - see https://go.microsoft.com/fwlink/?linkid=2131148. For more guidance on storing connection strings, see https://go.microsoft.com/fwlink/?LinkId=723263.
@@ -81,8 +88,12 @@ public partial class AutoEscolaContext : DbContext
             entity.Property(e => e.Id)
                 .HasDefaultValueSql("gen_random_uuid()")
                 .HasColumnName("id");
-            entity.Property(e => e.CompletionDate).HasColumnName("completion_date");
-            entity.Property(e => e.InitialDate).HasColumnName("initial_date");
+            entity.Property(e => e.CompletionDate).HasColumnName("completion_date")
+                .HasColumnType("timestamp without time zone");
+
+            entity.Property(e => e.InitialDate).HasColumnName("initial_date")
+                .HasColumnType("timestamp without time zone");
+
             entity.Property(e => e.UserId).HasColumnName("user_id");
             entity.Property(e => e.DriverLincenseID).HasColumnName("driver_license_id");
 
@@ -99,15 +110,20 @@ public partial class AutoEscolaContext : DbContext
 
         modelBuilder.Entity<Lesson>(entity =>
         {
+            entity.ToTable("lesson");
+
             entity.HasKey(e => e.Id).HasName("lesson_pkey");
 
-            entity.ToTable("lesson");
 
             entity.Property(e => e.Id)
                 .HasDefaultValueSql("gen_random_uuid()")
                 .HasColumnName("id");
-            entity.Property(e => e.CompletionDate).HasColumnName("completion_date");
-            entity.Property(e => e.InitialDate).HasColumnName("initial_date");
+            entity.Property(e => e.CompletionDate).HasColumnName("completion_date")
+                .HasColumnType("timestamp without time zone");
+
+            entity.Property(e => e.InitialDate).HasColumnName("initial_date")
+                .HasColumnType("timestamp without time zone");
+
             entity.Property(e => e.Instructor).HasColumnName("instructor");
             entity.Property(e => e.TotalTime).HasColumnName("total_time");
 
@@ -118,14 +134,16 @@ public partial class AutoEscolaContext : DbContext
 
         modelBuilder.Entity<Order>(entity =>
         {
+            entity.ToTable("order");  
+
             entity.HasKey(e => e.Id).HasName("Order_pkey");
 
-            entity.ToTable("order");  
 
             entity.Property(e => e.Id)
                 .HasDefaultValueSql("gen_random_uuid()")
                 .HasColumnName("id");
-            entity.Property(e => e.DateCreated).HasColumnName("date_created");
+            entity.Property(e => e.DateCreated).HasColumnName("date_created")
+                .HasColumnType("timestamp without time zone");
             entity.Property(e => e.Status).HasColumnName("status");
             entity.Property(e => e.ItemId).HasColumnName("item_id");
             entity.Property(e => e.UserId).HasColumnName("user_id");
@@ -149,9 +167,10 @@ public partial class AutoEscolaContext : DbContext
 
         modelBuilder.Entity<Payment>(entity =>
         {
+            entity.ToTable("payment");
+
             entity.HasKey(e => e.Id).HasName("payment_pkey");
 
-            entity.ToTable("payment");
 
             entity.Property(e => e.Id)
                 .HasDefaultValueSql("gen_random_uuid()")
@@ -161,7 +180,8 @@ public partial class AutoEscolaContext : DbContext
                 .HasColumnName("value");
             entity.Property(e => e.InstallmentCount).HasColumnName("installment_count");
             entity.Property(e => e.OrderId).HasColumnName("order_id");
-            entity.Property(e => e.PaymentDate).HasColumnName("paymentDate");
+            entity.Property(e => e.PaymentDate).HasColumnName("paymentDate")
+                .HasColumnType("timestamp without time zone");
             entity.Property(e => e.PaymentMethod).HasColumnName("method");
             entity.Property(e => e.AssasId).HasColumnName("assas_id");
             entity.Property(e => e.Status).HasColumnName("status");
@@ -183,9 +203,10 @@ public partial class AutoEscolaContext : DbContext
 
         modelBuilder.Entity<User>(entity =>
         {
-            entity.HasKey(e => e.Id).HasName("users_pkey");
 
             entity.ToTable("user");
+
+            entity.HasKey(e => e.Id).HasName("users_pkey");
 
             entity.Property(e => e.Id)
                 .HasDefaultValueSql("gen_random_uuid()")
@@ -205,17 +226,24 @@ public partial class AutoEscolaContext : DbContext
 
         modelBuilder.Entity<UserLesson>(entity =>
         {
-            entity.HasKey(e => e.Id).HasName("user_lesson_pkey");
 
             entity.ToTable("user_lesson");
+
+            entity.HasKey(e => e.Id).HasName("user_lesson_pkey");
 
             entity.Property(e => e.Id)
                 .HasDefaultValueSql("gen_random_uuid()")
                 .HasColumnName("id");
-            entity.Property(e => e.CompletionViewDate).HasColumnName("completion_view_date");
-            entity.Property(e => e.InitialViewDate).HasColumnName("initial_view_date");
+            entity.Property(e => e.CompletionViewDate).HasColumnName("completion_view_date")
+                .HasColumnType("timestamp without time zone");
+
+            entity.Property(e => e.InitialViewDate).HasColumnName("initial_view_date")
+                .HasColumnType("timestamp without time zone");
+
             entity.Property(e => e.Lesson).HasColumnName("lesson");
-            entity.Property(e => e.TotalTimeWatched).HasColumnName("total_time_watched");
+            entity.Property(e => e.TotalTimeWatched).HasColumnName("total_time_watched")
+                .HasColumnType("timestamp without time zone");
+
             entity.Property(e => e.UserId).HasColumnName("user_id");
 
             entity.HasOne(d => d.LessonNavigation).WithMany(p => p.UserLessons)
@@ -227,6 +255,117 @@ public partial class AutoEscolaContext : DbContext
                 .HasForeignKey(d => d.UserId)
                 .OnDelete(DeleteBehavior.ClientSetNull)
                 .HasConstraintName("user_lesson_user_id_fkey");
+        });
+
+
+        modelBuilder.Entity<ClassDriving>(entity =>
+        {
+            entity.ToTable("class_driving"); 
+
+            entity.HasKey(c => c.Id);
+
+            entity.Property(c => c.Id)
+                .HasColumnName("id")
+                .ValueGeneratedOnAdd();
+
+            entity.Property(c => c.ClassType)
+                .HasColumnName("class_type")
+                .HasMaxLength(100)
+                .IsRequired();
+
+            entity.Property(c => c.InitialDate)
+                .HasColumnName("initial_date")
+                .HasColumnType("timestamp without time zone")
+                .IsRequired();
+
+            entity.Property(c => c.CompletionDate)
+                .HasColumnName("completion_date")
+                .HasColumnType("timestamp without time zone");
+
+
+            entity.Property(c => c.Name)
+                .HasColumnName("name")
+                .IsRequired();
+
+            entity.Property(e => e.IsDeleted).HasColumnName("is_deleted");
+
+
+
+            entity.HasOne(c => c.DriverLicense)
+              .WithMany(dl => dl.Class)
+              .HasForeignKey(c => c.ClassType)
+              .HasPrincipalKey(dl => dl.Category)
+              .OnDelete(DeleteBehavior.Restrict);
+
+        });
+
+        modelBuilder.Entity<ClassStudent>(entity =>
+        {
+            entity.ToTable("class_students");
+            entity.HasKey(cs => cs.Id);
+
+            entity.Property(c => c.Id)
+                .HasColumnName("id")
+                .ValueGeneratedOnAdd();
+
+            entity.Property(c => c.ClassId)
+                .HasColumnName("class_id")
+                .ValueGeneratedOnAdd();
+
+            entity.Property(c => c.UserId)
+              .HasColumnName("user_id")
+              .ValueGeneratedOnAdd();
+
+            entity.Property(cs => cs.CreatedOn)
+                .HasColumnName("created_on")
+                .HasColumnType("timestamp without time zone")
+                .HasDefaultValueSql("CURRENT_DATE");
+
+            entity.HasOne(cs => cs.Class)
+                  .WithMany(c => c.Students)
+                  .HasForeignKey(cs => cs.ClassId)
+                  .OnDelete(DeleteBehavior.Cascade);
+
+            entity.HasOne(cs => cs.User)
+                  .WithMany()
+                  .HasForeignKey(cs => cs.UserId)
+                  .OnDelete(DeleteBehavior.Restrict);
+
+            entity.Property(e => e.IsDeleted).HasColumnName("is_deleted");
+        });
+
+        modelBuilder.Entity<ClassTeacher>(entity =>
+        {
+            entity.ToTable("class_teachers");
+            entity.HasKey(ct => ct.Id);
+
+            entity.Property(c => c.Id)
+              .HasColumnName("id")
+              .ValueGeneratedOnAdd();
+
+            entity.Property(ct => ct.CreatedOn)
+                .HasColumnName("created_on")
+                .HasColumnType("timestamp without time zone")
+                .HasDefaultValueSql("CURRENT_DATE");
+
+            entity.Property(ct => ct.ClassId)
+                .HasColumnName("class_id");
+
+            entity.Property(ct => ct.UserId)
+                .HasColumnName("user_id");
+
+            entity.HasOne(ct => ct.Class)
+                  .WithMany(c => c.Teachers)
+                  .HasForeignKey(ct => ct.ClassId)
+                  .OnDelete(DeleteBehavior.Cascade);
+
+
+            entity.HasOne(ct => ct.User)
+                  .WithMany()
+                  .HasForeignKey(ct => ct.UserId)
+                  .OnDelete(DeleteBehavior.Restrict);
+
+            entity.Property(e => e.IsDeleted).HasColumnName("is_deleted");
         });
 
         OnModelCreatingPartial(modelBuilder);

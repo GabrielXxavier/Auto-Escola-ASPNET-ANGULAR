@@ -23,7 +23,7 @@ namespace AutoEscola.Application.Services
                 DriverLincenseID = createEnrolledDto.DriverLincenseID,
                 Id = Guid.NewGuid(),
                 UserId = createEnrolledDto.UserId,
-                InitialDate = DateOnly.FromDateTime(DateTime.UtcNow)
+                InitialDate = DateTime.Now
 
             };
 
@@ -38,7 +38,7 @@ namespace AutoEscola.Application.Services
         {
             Enrolled enrolled = new Enrolled
             {
-                CompletionDate = DateOnly.FromDateTime(DateTime.UtcNow),
+                CompletionDate = DateTime.Now
                 
             };
 

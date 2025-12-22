@@ -33,7 +33,7 @@ namespace AutoEscola.Application.Services
                 UserId = createOrderDto.UserId,
                 ItemId = createOrderDto.ItemId,
                 Status = "PENDING",
-                DateCreated = DateOnly.FromDateTime(DateTime.UtcNow)
+                DateCreated = DateTime.Now
 
             };
 

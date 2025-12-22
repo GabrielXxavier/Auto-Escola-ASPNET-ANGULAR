@@ -51,10 +51,11 @@ namespace AutoEscola.Infra.Data.Repository
 
             var response = await GetForId(user.Id);
 
-            response.Name = user.Name ?? response.Name ;
-            response.Email = user.Email ?? response.Email ;
-            response.Phone = user.Phone ?? response.Phone ;
-            response.Password = user.Password ?? response.Password ;
+            response.Name = user.Name ?? response.Name;
+            response.Email = user.Email ?? response.Email;
+            response.Phone = user.Phone ?? response.Phone;
+            response.Role = user.Role ?? response.Role;
+            response.Password = user.Password ?? response.Password;
 
 
             _context.User.Entry(response).State = EntityState.Modified;
@@ -62,5 +63,142 @@ namespace AutoEscola.Infra.Data.Repository
             return response;
 
         }
+
+        public async Task<string> GetUserRole(Guid id)
+        {
+           return await _context.User.Select(u => u.Role).FirstOrDefaultAsync();
+        }
+
+        public async Task<List<User>> GetAllTeachers()
+        {
+            return await _context.User.Where(u => u.Role == "Teacher" && u.IsDeleted != true).ToListAsync();
+        }
+
+        public async Task<List<User>> GetAllStudents()
+        {
+            return await _context.User.Where(u => u.Role == "Student" && u.IsDeleted != true).ToListAsync();
+        }
+
+        public async Task<ResponseOffSetPaginator<User>> GetStudentsByLicenseCategoryPaged(int page, int limit, string driverLicenseCategory)
+        {
+            var totalStudentsCount = await _context.User
+
+                .Where(
+                    u => (u.Role == "Student" || u.Role == "Admin") && 
+                    u.IsDeleted != true &&
+                    u.Enrolleds.Any(e => e.DriverLincenseID == driverLicenseCategory)
+                )
+                .CountAsync();
+
+            var students = await _context.User
+                .Where(
+                    u => (u.Role == "Student" || u.Role == "Admin") &&
+                    u.IsDeleted != true &&
+                    u.Enrolleds.Any(e => e.DriverLincenseID == driverLicenseCategory)
+                )
+                .Skip((page - 1) * limit)
+                .Take(limit)
+                .ToListAsync();
+
+            return new ResponseOffSetPaginator<User>
+            {
+                TotalItemsCount = totalStudentsCount,
+                Data = students
+
+            };
+        }
+
+        public async Task<ResponseOffSetPaginator<User>> GetTeachersByLicenseCategoryPaged(int page, int limit, string driverLinceseCategory)
+        {
+            var totalTeachersCount = await _context.User
+                .Where(u => u.Role == "Teacher" && u.IsDeleted != true)
+                .CountAsync();
+
+            var teachers = await _context.User
+                .Where(u => u.Role == "Teacher" && u.IsDeleted != true)
+                .Skip((page - 1) * limit)
+                .Take(limit)
+                .ToListAsync();
+
+            return new ResponseOffSetPaginator<User>
+            {
+                TotalItemsCount = totalTeachersCount,
+                Data = teachers
+
+            };
+        }
+
+        public async Task<List<User>> GetStudentsByEmailCpfNameWithCategory(string searchTerm, string driverLicenseCategory)
+        {
+            List<User> students = await _context.User
+                .Where(
+                    u => (u.Role == "Student" || u.Role == "Admin") &&
+                    (EF.Functions.ILike(u.Cpf, $"%{searchTerm}%") || EF.Functions.ILike(u.Name, $"%{searchTerm}%") || EF.Functions.ILike(u.Email, $"%{searchTerm}%")) &&
+                    u.Enrolleds.Any(e => e.DriverLincenseID == driverLicenseCategory) &&
+                    u.IsDeleted != true
+                )
+                .Take(6)
+                .ToListAsync();
+
+            return students;
+        }
+
+        public async Task<List<User>> GetTeachersByEmailCpfNameWithCategory(string searchTerm, string driverLicenseCategory)
+        {
+            List<User> teachers = await _context.User
+              .Where(
+                  u => (u.Role == "Teacher" || u.Role == "Admin") &&
+                  (EF.Functions.ILike(u.Cpf, $"%{searchTerm}%") || EF.Functions.ILike(u.Name, $"%{searchTerm}%") || EF.Functions.ILike(u.Email, $"%{searchTerm}%")) &&
+                   u.Enrolleds.Any(e => e.DriverLincenseID == driverLicenseCategory) &&
+                  u.IsDeleted != true
+              )
+              .Take(6)
+              .ToListAsync();
+
+            return teachers;
+        }
+
+        public async Task<ResponseOffSetPaginator<User>> GetStudentsTeachersPaged(int page, int limit)
+        {
+            var totalStudentsCount = await _context.User
+
+                .Where(
+                    u => (u.Role == "Student" || u.Role == "Teacher" || u.Role == "Admin") &&
+                    u.IsDeleted != true 
+                )
+                .CountAsync();
+
+            var students = await _context.User
+                .Where(
+                    u => (u.Role == "Student" || u.Role == "Teacher" || u.Role == "Admin") &&
+                    u.IsDeleted != true 
+                )
+                .Skip(page)
+                .Take(limit)
+                .ToListAsync();
+
+            return new ResponseOffSetPaginator<User>
+            {
+                TotalItemsCount = totalStudentsCount,
+                Data = students
+
+            };
+        }
+
+        public async Task<List<User>> GetStudentsTeachersByEmailCpfName(string searchTerm)
+        {
+            List<User> teachers = await _context.User
+             .Where(
+                 u => (u.Role == "Student" || u.Role == "Teacher" || u.Role == "Admin") &&
+                 (EF.Functions.ILike(u.Cpf, $"%{searchTerm}%") || EF.Functions.ILike(u.Name, $"%{searchTerm}%") || EF.Functions.ILike(u.Email, $"%{searchTerm}%")) &&
+                 u.IsDeleted != true
+             )
+             .Take(6)
+             .ToListAsync();
+
+            return teachers;
+        }
+
+        
     }
 }

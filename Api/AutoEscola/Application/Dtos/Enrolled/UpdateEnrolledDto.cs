@@ -6,6 +6,6 @@
 
         public Guid? UserId { get; set; }
 
-        public DateOnly? CompletionDate { get; set; }
+        public DateTime? CompletionDate { get; set; }
     }
 }

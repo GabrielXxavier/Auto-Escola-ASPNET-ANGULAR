@@ -34,7 +34,7 @@ namespace AutoEscola.Application.Services.Mapping
             CreateMap<Customer, CreatedCustomerDto>().ReverseMap();
             CreateMap<Customer, ResponseCustomerDto>().ReverseMap();
 
-            CreateMap<CreateOrderDto, Order>().ForMember(dest => dest.DateCreated, opt => opt.MapFrom(src => DateOnly.FromDateTime(DateTime.Now)));
+            CreateMap<CreateOrderDto, Order>().ForMember(dest => dest.DateCreated, opt => opt.MapFrom(src => DateTime.Now));
             CreateMap<ResponseOrderDto, Order>().ReverseMap();
             CreateMap<UpdateOrderDto, Order>().ReverseMap();
 

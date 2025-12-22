@@ -349,3 +349,7 @@ C:\Users\gabri\source\repos\AutoEscola\Api\AutoEscola\obj\Debug\net8.0\AutoEscol
 C:\Users\gabri\source\repos\AutoEscola\Api\AutoEscola\obj\Debug\net8.0\ref\AutoEscola.dll
 C:\Users\gabri\source\repos\AutoEscola\Api\AutoEscola\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
 C:\Users\gabri\source\repos\AutoEscola\Api\AutoEscola\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\gabri\source\repos\AutoEscola\Api\AutoEscola\obj\Debug\net8.0\AutoEscola.sourcelink.json
+C:\Users\gabri\source\repos\AutoEscola\Api\AutoEscola\bin\Debug\net8.0\Microsoft.Extensions.Caching.StackExchangeRedis.dll
+C:\Users\gabri\source\repos\AutoEscola\Api\AutoEscola\bin\Debug\net8.0\Pipelines.Sockets.Unofficial.dll
+C:\Users\gabri\source\repos\AutoEscola\Api\AutoEscola\bin\Debug\net8.0\StackExchange.Redis.dll

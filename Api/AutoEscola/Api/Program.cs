@@ -1,7 +1,9 @@
+using AutoEscola.Api.Middlewars;
 using AutoEscola.Application.Interfaces;
 using AutoEscola.Application.Interfaces;
 using AutoEscola.Application.Services;
 using AutoEscola.Application.Services.Externals;
+using AutoEscola.Infra.Caching;
 using AutoEscola.Infra.Data.Context;
 using AutoEscola.Infra.Data.Repository;
 using AutoEscola.Infra.Data.Repository.Interfaces;
@@ -41,7 +43,10 @@ builder.Services.AddScoped<IPaymentRepository, PaymentRepository>();
 builder.Services.AddScoped<IEnrolled, EnrolledServices>();
 builder.Services.AddScoped<IEnrolledRepository, EnrolledRepository>();
 
+builder.Services.AddScoped<ICachingService, CachingService>();
 
+builder.Services.AddScoped<IClassRepository, ClassRepository>();
+builder.Services.AddScoped<IClass, ClassServices>();
 
 
 
@@ -63,6 +68,12 @@ builder.Services.AddDbContext<AutoEscolaContext>(options =>
     options.UseNpgsql("Server=localhost;Port=5432;Database=AutoEscolaVirada;User Id=postgres;Password=1209;")
         .EnableSensitiveDataLogging());
 
+builder.Services.AddStackExchangeRedisCache(options =>
+{
+    options.InstanceName = "instance";
+    options.Configuration = "localhost:6379";
+});
+
 builder.Services.AddCors(options =>
 {
     options.AddPolicy("AllowAngular",
@@ -70,7 +81,8 @@ builder.Services.AddCors(options =>
         {
             policy.WithOrigins("http://localhost:4200")
                   .AllowAnyHeader()
-                  .AllowAnyMethod();
+                  .AllowAnyMethod()
+                  .WithExposedHeaders("ReloadJwt", "Authorization");
         });
 });
 
@@ -102,6 +114,26 @@ builder.Services.AddSwaggerGen(options =>
         }
     });
 });
+
+builder.Services.AddAuthentication(options =>
+{
+    options.DefaultAuthenticateScheme = JwtBearerDefaults.AuthenticationScheme;
+    options.DefaultChallengeScheme = JwtBearerDefaults.AuthenticationScheme;
+})
+.AddJwtBearer(options =>
+{
+    options.TokenValidationParameters = new TokenValidationParameters
+    {
+        ValidateIssuerSigningKey = true,
+        IssuerSigningKey = new SymmetricSecurityKey(
+            Encoding.UTF8.GetBytes("logitecredraagonacerfaleniphone12promax")
+        ),
+        ValidateIssuer = false,
+        ValidateAudience = false,
+        ValidateLifetime = true,
+    };
+});
+
 var app = builder.Build();
 
 // Configure the HTTP request pipeline.
@@ -119,6 +151,9 @@ app.UseAuthentication();
 
 app.UseAuthorization();
 
+app.UseMiddleware<CheckRoleJwtMidleware>();
+
 app.MapControllers();
+
 
 app.Run();

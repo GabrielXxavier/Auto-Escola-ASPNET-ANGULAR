@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("AutoEscola")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+43416250cd6d3bbf7dce9e654bd40032ccf75f1d")]
 [assembly: System.Reflection.AssemblyProductAttribute("AutoEscola")]
 [assembly: System.Reflection.AssemblyTitleAttribute("AutoEscola")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -11,9 +11,9 @@ public partial class Enrolled
 
     public string DriverLincenseID { get; set; }
 
-    public DateOnly InitialDate { get; set; }
+    public DateTime InitialDate { get; set; }
 
-    public DateOnly? CompletionDate { get; set; }
+    public DateTime? CompletionDate { get; set; }
 
     public virtual DriverLicense DriverLicense { get; set; } = null!;
     public virtual User User { get; set; } = null!;

@@ -1,4 +1,5 @@
-﻿using AutoEscola.Domain.Models.Enums;
+﻿using AutoEscola.Domain.Entities;
+using AutoEscola.Domain.Models.Enums;
 using System;
 using System.Collections.Generic;
 using System.Reflection;
@@ -18,6 +19,8 @@ public class DriverLicense
     public int TotalDrivingLesson { get; set; }
 
     public bool IsDeleted { get; set; } = false;
+
+    public virtual ICollection<ClassDriving> Class { get; set; } = new List<ClassDriving>();
 
     public virtual ICollection<Enrolled> Enrolled { get; set; } = new List<Enrolled>();
 }

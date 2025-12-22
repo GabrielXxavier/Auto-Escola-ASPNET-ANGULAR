@@ -3,52 +3,16 @@
   "WorkspaceRootPath": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\application\\services\\externals\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\application\\services\\externals\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\infra\\data\\repository\\classrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\infra\\data\\repository\\classrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\application\\services\\classservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\application\\services\\classservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\infra\\data\\context\\appdbcontext-before.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\infra\\data\\context\\appdbcontext-before.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\infra\\data\\context\\autoescolacontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\infra\\data\\context\\autoescolacontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\api\\controllers\\auth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\api\\controllers\\auth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\application\\services\\externals\\assasservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\application\\services\\externals\\assasservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\application\\services\\paymentservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\application\\services\\paymentservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\application\\dtos\\payment\\createpaymentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\application\\dtos\\payment\\createpaymentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\application\\dtos\\payment\\responsepaymentcreditcarddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\application\\dtos\\payment\\responsepaymentcreditcarddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\application\\services\\customerservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\application\\services\\customerservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\api\\controllers\\paymentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\api\\controllers\\paymentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\api\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\api\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\api\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\api\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\application\\services\\userservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -59,60 +23,144 @@
       "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\infra\\data\\repository\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\domain\\models\\creditcardholderinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\domain\\models\\creditcardholderinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\application\\services\\enrolledservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\application\\services\\enrolledservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\domain\\models\\creditcard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\domain\\models\\creditcard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\infra\\data\\repository\\orderrespository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\infra\\data\\repository\\orderrespository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\infra\\data\\repository\\paymentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\infra\\data\\repository\\paymentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\infra\\data\\repository\\customerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\infra\\data\\repository\\customerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\application\\services\\paymentservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\application\\services\\paymentservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\api\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\api\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\api\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\api\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\application\\interfaces\\iuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\application\\interfaces\\iuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\domain\\entities\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\domain\\entities\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\infra\\data\\repository\\interfaces\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\infra\\data\\repository\\interfaces\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\application\\interfaces\\ienrolled.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\application\\interfaces\\ienrolled.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\application\\interfaces\\iclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\application\\interfaces\\iclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\api\\controllers\\classcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\api\\controllers\\classcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\application\\interfaces\\idriverlicense.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\application\\interfaces\\idriverlicense.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\application\\services\\orderservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\application\\services\\orderservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\application\\interfaces\\icustomer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\application\\interfaces\\icustomer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\infra\\data\\repository\\interfaces\\iclassrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\infra\\data\\repository\\interfaces\\iclassrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\infra\\data\\repository\\paymentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\infra\\data\\repository\\paymentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\infra\\data\\repository\\driverlicenserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\infra\\data\\repository\\driverlicenserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\application\\interfaces\\ipayment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\application\\interfaces\\ipayment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\application\\interfaces\\iorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\application\\interfaces\\iorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\infra\\data\\repository\\interfaces\\icustomerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\infra\\data\\repository\\interfaces\\icustomerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\api\\controllers\\driverlicensecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\api\\controllers\\driverlicensecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\application\\dtos\\user\\usercreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\application\\dtos\\user\\usercreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\domain\\entities\\enums\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\domain\\entities\\enums\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\application\\dtos\\user\\userupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\application\\dtos\\user\\userupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\application\\dtos\\user\\userresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\application\\dtos\\user\\userresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\infra\\data\\repository\\interfaces\\ienrolledrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\infra\\data\\repository\\interfaces\\ienrolledrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\application\\services\\customerservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\application\\services\\customerservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\application\\dtos\\class\\deleteclassentitydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\application\\dtos\\class\\deleteclassentitydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\application\\dtos\\payment\\createpaymentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\application\\dtos\\payment\\createpaymentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\domain\\entities\\driverlicense.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\domain\\entities\\driverlicense.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\domain\\entities\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\domain\\entities\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\infra\\data\\repository\\customerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\infra\\data\\repository\\customerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\application\\services\\externals\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\application\\services\\externals\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\application\\services\\orderservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\application\\services\\orderservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\application\\services\\externals\\assasservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\application\\services\\externals\\assasservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\domain\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\domain\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\domain\\entities\\enrolled.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\domain\\entities\\enrolled.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\application\\dtos\\paginator\\responseoffsetpaginatordto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\application\\dtos\\paginator\\responseoffsetpaginatordto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\infra\\data\\context\\autoescolacontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\infra\\data\\context\\autoescolacontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\application\\dtos\\enrolled\\createenrolleddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\application\\dtos\\enrolled\\createenrolleddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\application\\interfaces\\ienrolled.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\application\\interfaces\\ienrolled.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\infra\\data\\repository\\orderrespository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\infra\\data\\repository\\orderrespository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\domain\\entities\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -123,28 +171,60 @@
       "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\application\\services\\mapping\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\infra\\data\\repository\\interfaces\\iorderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\infra\\data\\repository\\interfaces\\iorderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\domain\\models\\responseoffsetpaginator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\domain\\models\\responseoffsetpaginator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\application\\interfaces\\iauthuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\application\\interfaces\\iauthuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\infra\\data\\repository\\interfaces\\ipaymentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\infra\\data\\repository\\interfaces\\ipaymentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\application\\services\\enrolledservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\application\\services\\enrolledservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\api\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\api\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\application\\dtos\\enrolled\\createenrolleddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\application\\dtos\\enrolled\\createenrolleddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\application\\dtos\\class\\getallclassentitypaginator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\application\\dtos\\class\\getallclassentitypaginator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\domain\\entities\\enrolled.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\domain\\entities\\enrolled.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\api\\controllers\\auth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\api\\controllers\\auth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\application\\services\\driverlicenseservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\application\\services\\driverlicenseservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\models\\user_lesson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\models\\user_lesson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\domain\\entities\\classteacher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\domain\\entities\\classteacher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\models\\lesson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\models\\lesson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\models\\enrolled.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\models\\enrolled.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\migrations\\20250923012202_nomedamigracao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\migrations\\20250923012202_nomedamigracao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\domain\\entities\\userlesson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\domain\\entities\\userlesson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\domain\\entities\\lesson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\domain\\entities\\lesson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\application\\dtos\\order\\responseorderdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\application\\dtos\\order\\responseorderdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\application\\dtos\\enrolled\\updateenrolleddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -155,84 +235,100 @@
       "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\application\\dtos\\enrolled\\responseenrolleddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\infra\\data\\repository\\enrolledrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\infra\\data\\repository\\enrolledrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\domain\\entities\\classstudent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\domain\\entities\\classstudent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\infra\\data\\repository\\interfaces\\ienrolledrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\infra\\data\\repository\\interfaces\\ienrolledrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\application\\dtos\\class\\responseclassentitysdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\application\\dtos\\class\\responseclassentitysdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\infra\\data\\repository\\driverlicenserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\infra\\data\\repository\\driverlicenserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\application\\dtos\\class\\responseclassdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\application\\dtos\\class\\responseclassdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\domain\\entities\\lesson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\domain\\entities\\lesson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\domain\\entities\\classdriving.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\domain\\entities\\classdriving.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\domain\\entities\\driverlicense.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\domain\\entities\\driverlicense.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\api\\controllers\\driverlicensecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\api\\controllers\\driverlicensecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\domain\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\domain\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\infra\\data\\repository\\interfaces\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\infra\\data\\repository\\interfaces\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\application\\dtos\\class\\createclassdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\application\\dtos\\class\\createclassdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\infra\\data\\repository\\interfaces\\ipaymentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\infra\\data\\repository\\interfaces\\ipaymentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\application\\dtos\\class\\createclassteacherdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\application\\dtos\\class\\createclassteacherdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\application\\dtos\\payment\\responseqrcodepaymentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\application\\dtos\\payment\\responseqrcodepaymentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\application\\dtos\\payment\\responsepaymentcreditcarddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\application\\dtos\\payment\\responsepaymentcreditcarddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\application\\dtos\\assas\\assaspayment\\payassaspaymentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\application\\dtos\\assas\\assaspayment\\payassaspaymentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\application\\dtos\\assas\\assaspayment\\responseassaspaymentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\application\\dtos\\assas\\assaspayment\\responseassaspaymentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\domain\\entities\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\domain\\entities\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+      "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\application\\dtos\\order\\updateorderdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\application\\dtos\\order\\updateorderdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\api\\autoescola.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
-      "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\api\\autoescola.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+      "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\infra\\data\\repository\\enrolledrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\infra\\data\\repository\\enrolledrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\application\\interfaces\\iassas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\application\\interfaces\\iassas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\application\\dtos\\assas\\assaspayment\\responseqrpixassaspayment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\application\\dtos\\assas\\assaspayment\\responseqrpixassaspayment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\application\\services\\driverlicenseservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\application\\services\\driverlicenseservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\application\\dtos\\assas\\assascustumer\\responseassascustomerdto_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\application\\dtos\\assas\\assascustumer\\responseassascustomerdto_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\infra\\data\\repository\\interfaces\\idriverlicenserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\infra\\data\\repository\\interfaces\\idriverlicenserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\application\\interfaces\\icustomer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\application\\interfaces\\icustomer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\models\\autoescolacontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\models\\autoescolacontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\application\\dtos\\assas\\assascustumer\\createassascustomerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\application\\dtos\\assas\\assascustumer\\createassascustomerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\application\\interfaces\\iauthuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\application\\interfaces\\iauthuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\domain\\entities\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\domain\\entities\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\application\\dtos\\class\\getallclassentitysdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\application\\dtos\\class\\getallclassentitysdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\domain\\entities\\responsemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\domain\\entities\\responsemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\infra\\data\\repository\\interfaces\\iorderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\infra\\data\\repository\\interfaces\\iorderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\infra\\data\\context\\appdbcontext-before.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\infra\\data\\context\\appdbcontext-before.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|c:\\users\\gabri\\source\\repos\\autoescola\\api\\autoescola\\application\\interfaces\\iorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07FE8B34-E688-41A9-B5B7-1D4063EA7E4E}|AutoEscola\\AutoEscola.csproj|solutionrelative:autoescola\\application\\interfaces\\iorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Application\\Dtos\\Class\\CreateClassTeacher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:AutoEscola\\Application\\Dtos\\Class\\CreateClassTeacher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Application\\Dtos\\Class\\CreateClassStudent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:AutoEscola\\Application\\Dtos\\Class\\CreateClassStudent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -242,168 +338,309 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 29,
+          "SelectedChildIndex": 8,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "Auth.cs",
-              "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Api\\Controllers\\Auth.cs",
-              "RelativeDocumentMoniker": "AutoEscola\\Api\\Controllers\\Auth.cs",
-              "ToolTip": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Api\\Controllers\\Auth.cs",
-              "RelativeToolTip": "AutoEscola\\Api\\Controllers\\Auth.cs",
-              "ViewState": "AgIAAAkAAAAAAAAAAAAAACIAAAAdAAAAAAAAAA==",
+              "DocumentIndex": 20,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Domain\\Entities\\Enums\\Category.cs",
+              "RelativeDocumentMoniker": "AutoEscola\\Domain\\Entities\\Enums\\Category.cs",
+              "ToolTip": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Domain\\Entities\\Enums\\Category.cs",
+              "RelativeToolTip": "AutoEscola\\Domain\\Entities\\Enums\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-01T00:13:05.361Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-20T16:19:01.163Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{6324226f-61b6-4f28-92ee-18d4b5fe1e48}"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 20,
+              "DocumentIndex": 2,
               "Title": "UserController.cs",
               "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Api\\Controllers\\UserController.cs",
               "RelativeDocumentMoniker": "AutoEscola\\Api\\Controllers\\UserController.cs",
               "ToolTip": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Api\\Controllers\\UserController.cs",
               "RelativeToolTip": "AutoEscola\\Api\\Controllers\\UserController.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAABgAAAAMAAAAAAAAAA==",
+              "ViewState": "AgIAADYAAAAAAAAAAAAcwEkAAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-28T23:14:43.139Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 31,
-              "Title": "IAuthUser.cs",
-              "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Application\\Interfaces\\IAuthUser.cs",
-              "RelativeDocumentMoniker": "AutoEscola\\Application\\Interfaces\\IAuthUser.cs",
-              "ToolTip": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Application\\Interfaces\\IAuthUser.cs",
-              "RelativeToolTip": "AutoEscola\\Application\\Interfaces\\IAuthUser.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 15,
+              "Title": "PaymentRepository.cs",
+              "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Infra\\Data\\Repository\\PaymentRepository.cs",
+              "RelativeDocumentMoniker": "AutoEscola\\Infra\\Data\\Repository\\PaymentRepository.cs",
+              "ToolTip": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Infra\\Data\\Repository\\PaymentRepository.cs",
+              "RelativeToolTip": "AutoEscola\\Infra\\Data\\Repository\\PaymentRepository.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAkwBYAAAAmAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-28T00:36:47.825Z"
+              "WhenOpened": "2025-10-22T02:09:16.381Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 32,
-              "Title": "EnrolledServices.cs",
-              "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Application\\Services\\EnrolledServices.cs",
-              "RelativeDocumentMoniker": "AutoEscola\\Application\\Services\\EnrolledServices.cs",
-              "ToolTip": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Application\\Services\\EnrolledServices.cs",
-              "RelativeToolTip": "AutoEscola\\Application\\Services\\EnrolledServices.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA1AAAAAAAAAA==",
+              "DocumentIndex": 1,
+              "Title": "ClassServices.cs",
+              "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Application\\Services\\ClassServices.cs",
+              "RelativeDocumentMoniker": "AutoEscola\\Application\\Services\\ClassServices.cs",
+              "ToolTip": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Application\\Services\\ClassServices.cs",
+              "RelativeToolTip": "AutoEscola\\Application\\Services\\ClassServices.cs",
+              "ViewState": "AgIAALIAAAAAAAAAAAAwwMQAAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-24T01:06:40.949Z"
+              "WhenOpened": "2025-11-25T01:08:30.321Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 36,
-              "Title": "UpdateEnrolledDto.cs",
-              "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Application\\Dtos\\Enrolled\\UpdateEnrolledDto.cs",
-              "RelativeDocumentMoniker": "AutoEscola\\Application\\Dtos\\Enrolled\\UpdateEnrolledDto.cs",
-              "ToolTip": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Application\\Dtos\\Enrolled\\UpdateEnrolledDto.cs",
-              "RelativeToolTip": "AutoEscola\\Application\\Dtos\\Enrolled\\UpdateEnrolledDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 11,
+              "Title": "ClassController.cs",
+              "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Api\\Controllers\\ClassController.cs",
+              "RelativeDocumentMoniker": "AutoEscola\\Api\\Controllers\\ClassController.cs",
+              "ToolTip": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Api\\Controllers\\ClassController.cs",
+              "RelativeToolTip": "AutoEscola\\Api\\Controllers\\ClassController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAB4AAAAmAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-24T01:05:37.076Z"
+              "WhenOpened": "2025-11-20T23:41:56.656Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 22,
-              "Title": "IEnrolled.cs",
-              "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Application\\Interfaces\\IEnrolled.cs",
-              "RelativeDocumentMoniker": "AutoEscola\\Application\\Interfaces\\IEnrolled.cs",
-              "ToolTip": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Application\\Interfaces\\IEnrolled.cs",
-              "RelativeToolTip": "AutoEscola\\Application\\Interfaces\\IEnrolled.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAcAAAAuAAAAAAAAAA==",
+              "DocumentIndex": 10,
+              "Title": "IClass.cs",
+              "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Application\\Interfaces\\IClass.cs",
+              "RelativeDocumentMoniker": "AutoEscola\\Application\\Interfaces\\IClass.cs",
+              "ToolTip": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Application\\Interfaces\\IClass.cs",
+              "RelativeToolTip": "AutoEscola\\Application\\Interfaces\\IClass.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAswBQAAAASAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-24T00:47:21.12Z"
+              "WhenOpened": "2025-11-20T17:24:31.164Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 18,
-              "Title": "CustomerRepository.cs",
-              "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Infra\\Data\\Repository\\CustomerRepository.cs",
-              "RelativeDocumentMoniker": "AutoEscola\\Infra\\Data\\Repository\\CustomerRepository.cs",
-              "ToolTip": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Infra\\Data\\Repository\\CustomerRepository.cs",
-              "RelativeToolTip": "AutoEscola\\Infra\\Data\\Repository\\CustomerRepository.cs",
-              "ViewState": "AgIAAAsAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 0,
+              "Title": "ClassRepository.cs",
+              "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Infra\\Data\\Repository\\ClassRepository.cs",
+              "RelativeDocumentMoniker": "AutoEscola\\Infra\\Data\\Repository\\ClassRepository.cs",
+              "ToolTip": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Infra\\Data\\Repository\\ClassRepository.cs",
+              "RelativeToolTip": "AutoEscola\\Infra\\Data\\Repository\\ClassRepository.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAADwvycAAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-24T00:43:45.234Z"
+              "WhenOpened": "2025-11-20T16:38:42.415Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 43,
-              "Title": "User.cs",
-              "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Domain\\Entities\\User.cs",
-              "RelativeDocumentMoniker": "AutoEscola\\Domain\\Entities\\User.cs",
-              "ToolTip": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Domain\\Entities\\User.cs",
-              "RelativeToolTip": "AutoEscola\\Domain\\Entities\\User.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 3,
+              "Title": "UserServices.cs",
+              "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Application\\Services\\UserServices.cs",
+              "RelativeDocumentMoniker": "AutoEscola\\Application\\Services\\UserServices.cs",
+              "ToolTip": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Application\\Services\\UserServices.cs",
+              "RelativeToolTip": "AutoEscola\\Application\\Services\\UserServices.cs",
+              "ViewState": "AgIAAF0AAAAAAAAAAAAowG4AAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-24T00:41:13.413Z"
+              "WhenOpened": "2025-10-17T00:05:51.971Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 42,
-              "Title": "DriverLicense.cs",
-              "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Domain\\Entities\\DriverLicense.cs",
-              "RelativeDocumentMoniker": "AutoEscola\\Domain\\Entities\\DriverLicense.cs",
-              "ToolTip": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Domain\\Entities\\DriverLicense.cs",
-              "RelativeToolTip": "AutoEscola\\Domain\\Entities\\DriverLicense.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBUAAAApAAAAAAAAAA==",
+              "DocumentIndex": 8,
+              "Title": "IUser.cs",
+              "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Application\\Interfaces\\IUser.cs",
+              "RelativeDocumentMoniker": "AutoEscola\\Application\\Interfaces\\IUser.cs",
+              "ToolTip": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Application\\Interfaces\\IUser.cs",
+              "RelativeToolTip": "AutoEscola\\Application\\Interfaces\\IUser.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAIAwwCIAAAA6AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-24T00:39:40.889Z"
+              "WhenOpened": "2025-11-29T15:31:55.948Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 44,
+              "DocumentIndex": 4,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Infra\\Data\\Repository\\UserRepository.cs",
+              "RelativeDocumentMoniker": "AutoEscola\\Infra\\Data\\Repository\\UserRepository.cs",
+              "ToolTip": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Infra\\Data\\Repository\\UserRepository.cs",
+              "RelativeToolTip": "AutoEscola\\Infra\\Data\\Repository\\UserRepository.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAQwDUAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T02:14:33.36Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
               "Title": "IUserRepository.cs",
               "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Infra\\Data\\Repository\\Interfaces\\IUserRepository.cs",
               "RelativeDocumentMoniker": "AutoEscola\\Infra\\Data\\Repository\\Interfaces\\IUserRepository.cs",
               "ToolTip": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Infra\\Data\\Repository\\Interfaces\\IUserRepository.cs",
               "RelativeToolTip": "AutoEscola\\Infra\\Data\\Repository\\Interfaces\\IUserRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAmwAQAAAAVAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-24T00:25:54.45Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 38,
-              "Title": "EnrolledRepository.cs",
-              "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Infra\\Data\\Repository\\EnrolledRepository.cs",
-              "RelativeDocumentMoniker": "AutoEscola\\Infra\\Data\\Repository\\EnrolledRepository.cs",
-              "ToolTip": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Infra\\Data\\Repository\\EnrolledRepository.cs",
-              "RelativeToolTip": "AutoEscola\\Infra\\Data\\Repository\\EnrolledRepository.cs",
-              "ViewState": "AgIAABcAAAAAAAAAAAAwwDEAAABgAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-24T00:26:13.099Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 45,
-              "Title": "IPaymentRepository.cs",
-              "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Infra\\Data\\Repository\\Interfaces\\IPaymentRepository.cs",
-              "RelativeDocumentMoniker": "AutoEscola\\Infra\\Data\\Repository\\Interfaces\\IPaymentRepository.cs",
-              "ToolTip": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Infra\\Data\\Repository\\Interfaces\\IPaymentRepository.cs",
-              "RelativeToolTip": "AutoEscola\\Infra\\Data\\Repository\\Interfaces\\IPaymentRepository.cs",
+              "DocumentIndex": 16,
+              "Title": "DriverLicenseRepository.cs",
+              "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Infra\\Data\\Repository\\DriverLicenseRepository.cs",
+              "RelativeDocumentMoniker": "AutoEscola\\Infra\\Data\\Repository\\DriverLicenseRepository.cs",
+              "ToolTip": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Infra\\Data\\Repository\\DriverLicenseRepository.cs",
+              "RelativeToolTip": "AutoEscola\\Infra\\Data\\Repository\\DriverLicenseRepository.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-24T00:25:53.132Z"
+              "WhenOpened": "2025-10-22T02:14:39.579Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 30,
-              "Title": "IOrderRepository.cs",
-              "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Infra\\Data\\Repository\\Interfaces\\IOrderRepository.cs",
-              "RelativeDocumentMoniker": "AutoEscola\\Infra\\Data\\Repository\\Interfaces\\IOrderRepository.cs",
-              "ToolTip": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Infra\\Data\\Repository\\Interfaces\\IOrderRepository.cs",
-              "RelativeToolTip": "AutoEscola\\Infra\\Data\\Repository\\Interfaces\\IOrderRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAUAAAAAAAAAA==",
+              "DocumentIndex": 14,
+              "Title": "IClassRepository.cs",
+              "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Infra\\Data\\Repository\\Interfaces\\IClassRepository.cs",
+              "RelativeDocumentMoniker": "AutoEscola\\Infra\\Data\\Repository\\Interfaces\\IClassRepository.cs",
+              "ToolTip": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Infra\\Data\\Repository\\Interfaces\\IClassRepository.cs",
+              "RelativeToolTip": "AutoEscola\\Infra\\Data\\Repository\\Interfaces\\IClassRepository.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAQwBQAAAApAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-24T00:25:50.984Z"
+              "WhenOpened": "2025-11-25T01:07:29.551Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 39,
+              "DocumentIndex": 12,
+              "Title": "IDriverLicense.cs",
+              "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Application\\Interfaces\\IDriverLicense.cs",
+              "RelativeDocumentMoniker": "AutoEscola\\Application\\Interfaces\\IDriverLicense.cs",
+              "ToolTip": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Application\\Interfaces\\IDriverLicense.cs",
+              "RelativeToolTip": "AutoEscola\\Application\\Interfaces\\IDriverLicense.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T02:41:22.486Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ICustomer.cs",
+              "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Application\\Interfaces\\ICustomer.cs",
+              "RelativeDocumentMoniker": "AutoEscola\\Application\\Interfaces\\ICustomer.cs",
+              "ToolTip": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Application\\Interfaces\\ICustomer.cs",
+              "RelativeToolTip": "AutoEscola\\Application\\Interfaces\\ICustomer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T00:05:44.544Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EnrolledServices.cs",
+              "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Application\\Services\\EnrolledServices.cs",
+              "RelativeDocumentMoniker": "AutoEscola\\Application\\Services\\EnrolledServices.cs",
+              "ToolTip": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Application\\Services\\EnrolledServices.cs",
+              "RelativeToolTip": "AutoEscola\\Application\\Services\\EnrolledServices.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAowBEAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T01:06:40.949Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ICustomerRepository.cs",
+              "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Infra\\Data\\Repository\\Interfaces\\ICustomerRepository.cs",
+              "RelativeDocumentMoniker": "AutoEscola\\Infra\\Data\\Repository\\Interfaces\\ICustomerRepository.cs",
+              "ToolTip": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Infra\\Data\\Repository\\Interfaces\\ICustomerRepository.cs",
+              "RelativeToolTip": "AutoEscola\\Infra\\Data\\Repository\\Interfaces\\ICustomerRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T17:23:35.38Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "IPayment.cs",
+              "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Application\\Interfaces\\IPayment.cs",
+              "RelativeDocumentMoniker": "AutoEscola\\Application\\Interfaces\\IPayment.cs",
+              "ToolTip": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Application\\Interfaces\\IPayment.cs",
+              "RelativeToolTip": "AutoEscola\\Application\\Interfaces\\IPayment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T00:55:45.959Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "UserCreateDTO.cs",
+              "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Application\\Dtos\\User\\UserCreateDTO.cs",
+              "RelativeDocumentMoniker": "AutoEscola\\Application\\Dtos\\User\\UserCreateDTO.cs",
+              "ToolTip": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Application\\Dtos\\User\\UserCreateDTO.cs",
+              "RelativeToolTip": "AutoEscola\\Application\\Dtos\\User\\UserCreateDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T23:34:20.528Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "CustomerServices.cs",
+              "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Application\\Services\\CustomerServices.cs",
+              "RelativeDocumentMoniker": "AutoEscola\\Application\\Services\\CustomerServices.cs",
+              "ToolTip": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Application\\Services\\CustomerServices.cs",
+              "RelativeToolTip": "AutoEscola\\Application\\Services\\CustomerServices.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAUwBkAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T23:49:48.863Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "ResponseOffSetPaginator.cs",
+              "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Domain\\Models\\ResponseOffSetPaginator.cs",
+              "RelativeDocumentMoniker": "AutoEscola\\Domain\\Models\\ResponseOffSetPaginator.cs",
+              "ToolTip": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Domain\\Models\\ResponseOffSetPaginator.cs",
+              "RelativeToolTip": "AutoEscola\\Domain\\Models\\ResponseOffSetPaginator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAQAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T23:36:07.444Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PaymentServices.cs",
+              "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Application\\Services\\PaymentServices.cs",
+              "RelativeDocumentMoniker": "AutoEscola\\Application\\Services\\PaymentServices.cs",
+              "ToolTip": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Application\\Services\\PaymentServices.cs",
+              "RelativeToolTip": "AutoEscola\\Application\\Services\\PaymentServices.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAgwD0AAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T23:39:43.336Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "UserResponseDTO.cs",
+              "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Application\\Dtos\\User\\UserResponseDTO.cs",
+              "RelativeDocumentMoniker": "AutoEscola\\Application\\Dtos\\User\\UserResponseDTO.cs",
+              "ToolTip": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Application\\Dtos\\User\\UserResponseDTO.cs",
+              "RelativeToolTip": "AutoEscola\\Application\\Dtos\\User\\UserResponseDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T23:35:19.831Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "UserUpdateDTO.cs",
+              "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Application\\Dtos\\User\\UserUpdateDTO.cs",
+              "RelativeDocumentMoniker": "AutoEscola\\Application\\Dtos\\User\\UserUpdateDTO.cs",
+              "ToolTip": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Application\\Dtos\\User\\UserUpdateDTO.cs",
+              "RelativeToolTip": "AutoEscola\\Application\\Dtos\\User\\UserUpdateDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T23:35:21.589Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
               "Title": "IEnrolledRepository.cs",
               "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Infra\\Data\\Repository\\Interfaces\\IEnrolledRepository.cs",
               "RelativeDocumentMoniker": "AutoEscola\\Infra\\Data\\Repository\\Interfaces\\IEnrolledRepository.cs",
@@ -415,270 +652,147 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 37,
-              "Title": "ResponseEnrolledDto.cs",
-              "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Application\\Dtos\\Enrolled\\ResponseEnrolledDto.cs",
-              "RelativeDocumentMoniker": "AutoEscola\\Application\\Dtos\\Enrolled\\ResponseEnrolledDto.cs",
-              "ToolTip": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Application\\Dtos\\Enrolled\\ResponseEnrolledDto.cs",
-              "RelativeToolTip": "AutoEscola\\Application\\Dtos\\Enrolled\\ResponseEnrolledDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAIAAAAAAAAAA==",
+              "DocumentIndex": 25,
+              "Title": "DeleteClassEntityDto.cs",
+              "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Application\\Dtos\\Class\\DeleteClassEntityDto.cs",
+              "RelativeDocumentMoniker": "AutoEscola\\Application\\Dtos\\Class\\DeleteClassEntityDto.cs",
+              "ToolTip": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Application\\Dtos\\Class\\DeleteClassEntityDto.cs",
+              "RelativeToolTip": "AutoEscola\\Application\\Dtos\\Class\\DeleteClassEntityDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAARAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-24T00:19:56.178Z"
+              "WhenOpened": "2025-11-21T16:05:08.861Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 33,
-              "Title": "CreateEnrolledDto.cs",
-              "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Application\\Dtos\\Enrolled\\CreateEnrolledDto.cs",
-              "RelativeDocumentMoniker": "AutoEscola\\Application\\Dtos\\Enrolled\\CreateEnrolledDto.cs",
-              "ToolTip": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Application\\Dtos\\Enrolled\\CreateEnrolledDto.cs",
-              "RelativeToolTip": "AutoEscola\\Application\\Dtos\\Enrolled\\CreateEnrolledDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAIAAAARAAAAAAAAAA==",
+              "DocumentIndex": 49,
+              "Title": "order.cs",
+              "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Models\\order.cs",
+              "RelativeDocumentMoniker": "AutoEscola\\Models\\order.cs",
+              "ToolTip": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Models\\order.cs",
+              "RelativeToolTip": "AutoEscola\\Models\\order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAATAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-24T00:19:29.866Z"
+              "WhenOpened": "2025-12-02T23:15:56.31Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "AppDbContext-before.cs",
-              "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Infra\\Data\\Context\\AppDbContext-before.cs",
-              "RelativeDocumentMoniker": "AutoEscola\\Infra\\Data\\Context\\AppDbContext-before.cs",
-              "ToolTip": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Infra\\Data\\Context\\AppDbContext-before.cs",
-              "RelativeToolTip": "AutoEscola\\Infra\\Data\\Context\\AppDbContext-before.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 47,
+              "Title": "user_lesson.cs",
+              "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Models\\user_lesson.cs",
+              "RelativeDocumentMoniker": "AutoEscola\\Models\\user_lesson.cs",
+              "ToolTip": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Models\\user_lesson.cs",
+              "RelativeToolTip": "AutoEscola\\Models\\user_lesson.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAALAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-23T00:18:29.808Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-02T23:16:02.869Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 40,
-              "Title": "DriverLicenseRepository.cs",
-              "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Infra\\Data\\Repository\\DriverLicenseRepository.cs",
-              "RelativeDocumentMoniker": "AutoEscola\\Infra\\Data\\Repository\\DriverLicenseRepository.cs",
-              "ToolTip": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Infra\\Data\\Repository\\DriverLicenseRepository.cs",
-              "RelativeToolTip": "AutoEscola\\Infra\\Data\\Repository\\DriverLicenseRepository.cs",
-              "ViewState": "AgIAABUAAAAAAAAAAAAowAAAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 45,
+              "Title": "GetAllClassEntityPaginator.cs",
+              "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Application\\Dtos\\Class\\GetAllClassEntityPaginator.cs",
+              "RelativeDocumentMoniker": "AutoEscola\\Application\\Dtos\\Class\\GetAllClassEntityPaginator.cs",
+              "ToolTip": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Application\\Dtos\\Class\\GetAllClassEntityPaginator.cs",
+              "RelativeToolTip": "AutoEscola\\Application\\Dtos\\Class\\GetAllClassEntityPaginator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-22T02:14:39.579Z"
+              "WhenOpened": "2025-12-02T23:18:21.541Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "UserRepository.cs",
-              "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Infra\\Data\\Repository\\UserRepository.cs",
-              "RelativeDocumentMoniker": "AutoEscola\\Infra\\Data\\Repository\\UserRepository.cs",
-              "ToolTip": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Infra\\Data\\Repository\\UserRepository.cs",
-              "RelativeToolTip": "AutoEscola\\Infra\\Data\\Repository\\UserRepository.cs",
-              "ViewState": "AgIAABUAAAAAAAAAAAAtwCMAAAAgAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-22T02:14:33.36Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 17,
-              "Title": "PaymentRepository.cs",
-              "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Infra\\Data\\Repository\\PaymentRepository.cs",
-              "RelativeDocumentMoniker": "AutoEscola\\Infra\\Data\\Repository\\PaymentRepository.cs",
-              "ToolTip": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Infra\\Data\\Repository\\PaymentRepository.cs",
-              "RelativeToolTip": "AutoEscola\\Infra\\Data\\Repository\\PaymentRepository.cs",
-              "ViewState": "AgIAAAUAAAAAAAAAAAAswA8AAAAhAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-22T02:09:16.381Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 16,
-              "Title": "OrderRespository.cs",
-              "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Infra\\Data\\Repository\\OrderRespository.cs",
-              "RelativeDocumentMoniker": "AutoEscola\\Infra\\Data\\Repository\\OrderRespository.cs",
-              "ToolTip": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Infra\\Data\\Repository\\OrderRespository.cs",
-              "RelativeToolTip": "AutoEscola\\Infra\\Data\\Repository\\OrderRespository.cs",
-              "ViewState": "AgIAAA0AAAAAAAAAAAAgwCAAAAA0AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-22T00:35:30.297Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "AutoEscolaContext.cs",
-              "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Infra\\Data\\Context\\AutoEscolaContext.cs",
-              "RelativeDocumentMoniker": "AutoEscola\\Infra\\Data\\Context\\AutoEscolaContext.cs",
-              "ToolTip": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Infra\\Data\\Context\\AutoEscolaContext.cs",
-              "RelativeToolTip": "AutoEscola\\Infra\\Data\\Context\\AutoEscolaContext.cs",
-              "ViewState": "AgIAAAsAAAAAAAAAAAArwBwAAAAlAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-22T01:58:57.372Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 29,
-              "Title": "MappingProfile.cs",
-              "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Application\\Services\\Mapping\\MappingProfile.cs",
-              "RelativeDocumentMoniker": "AutoEscola\\Application\\Services\\Mapping\\MappingProfile.cs",
-              "ToolTip": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Application\\Services\\Mapping\\MappingProfile.cs",
-              "RelativeToolTip": "AutoEscola\\Application\\Services\\Mapping\\MappingProfile.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAUwCcAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-21T02:14:39.512Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 27,
-              "Title": "DriverLicenseController.cs",
-              "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Api\\Controllers\\DriverLicenseController.cs",
-              "RelativeDocumentMoniker": "AutoEscola\\Api\\Controllers\\DriverLicenseController.cs",
-              "ToolTip": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Api\\Controllers\\DriverLicenseController.cs",
-              "RelativeToolTip": "AutoEscola\\Api\\Controllers\\DriverLicenseController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-21T02:14:29.808Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "CustomerController.cs",
-              "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Api\\Controllers\\CustomerController.cs",
-              "RelativeDocumentMoniker": "AutoEscola\\Api\\Controllers\\CustomerController.cs",
-              "ToolTip": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Api\\Controllers\\CustomerController.cs",
-              "RelativeToolTip": "AutoEscola\\Api\\Controllers\\CustomerController.cs",
-              "ViewState": "AgIAABEAAAAAAAAAAAD4vx8AAAAMAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-21T01:47:28.296Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 19,
+              "DocumentIndex": 7,
               "Title": "OrderController.cs",
               "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Api\\Controllers\\OrderController.cs",
               "RelativeDocumentMoniker": "AutoEscola\\Api\\Controllers\\OrderController.cs",
               "ToolTip": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Api\\Controllers\\OrderController.cs",
               "RelativeToolTip": "AutoEscola\\Api\\Controllers\\OrderController.cs",
-              "ViewState": "AgIAABgAAAAAAAAAAAArwBEAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAACAAAAAdAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-21T01:35:39.145Z"
+              "WhenOpened": "2025-12-03T01:07:11.699Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 50,
-              "Title": "AutoEscola.http",
-              "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Api\\AutoEscola.http",
-              "RelativeDocumentMoniker": "AutoEscola\\Api\\AutoEscola.http",
-              "ToolTip": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Api\\AutoEscola.http",
-              "RelativeToolTip": "AutoEscola\\Api\\AutoEscola.http",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
-              "WhenOpened": "2025-10-20T02:24:10.785Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 35,
-              "Title": "DriverLicenseServices.cs",
-              "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Application\\Services\\DriverLicenseServices.cs",
-              "RelativeDocumentMoniker": "AutoEscola\\Application\\Services\\DriverLicenseServices.cs",
-              "ToolTip": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Application\\Services\\DriverLicenseServices.cs",
-              "RelativeToolTip": "AutoEscola\\Application\\Services\\DriverLicenseServices.cs",
-              "ViewState": "AgIAACkAAAAAAAAAAAAwwAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-20T02:18:57.712Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 23,
-              "Title": "IDriverLicense.cs",
-              "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Application\\Interfaces\\IDriverLicense.cs",
-              "RelativeDocumentMoniker": "AutoEscola\\Application\\Interfaces\\IDriverLicense.cs",
-              "ToolTip": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Application\\Interfaces\\IDriverLicense.cs",
-              "RelativeToolTip": "AutoEscola\\Application\\Interfaces\\IDriverLicense.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-18T16:08:26.972Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 30,
               "Title": "TokenService.cs",
               "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Application\\Services\\Externals\\TokenService.cs",
               "RelativeDocumentMoniker": "AutoEscola\\Application\\Services\\Externals\\TokenService.cs",
               "ToolTip": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Application\\Services\\Externals\\TokenService.cs",
               "RelativeToolTip": "AutoEscola\\Application\\Services\\Externals\\TokenService.cs",
-              "ViewState": "AgIAAA8AAAAAAAAAAAAAACIAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAABgAAAAAAAAAAAA5wBoAAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-18T16:06:35.88Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-04T23:43:25.295Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "CustomerServices.cs",
-              "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Application\\Services\\CustomerServices.cs",
-              "RelativeDocumentMoniker": "AutoEscola\\Application\\Services\\CustomerServices.cs",
-              "ToolTip": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Application\\Services\\CustomerServices.cs",
-              "RelativeToolTip": "AutoEscola\\Application\\Services\\CustomerServices.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAMAAAAAAAAAA==",
+              "DocumentIndex": 28,
+              "Title": "Payment.cs",
+              "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Domain\\Entities\\Payment.cs",
+              "RelativeDocumentMoniker": "AutoEscola\\Domain\\Entities\\Payment.cs",
+              "ToolTip": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Domain\\Entities\\Payment.cs",
+              "RelativeToolTip": "AutoEscola\\Domain\\Entities\\Payment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-18T15:34:15.678Z"
+              "WhenOpened": "2025-12-05T00:57:07.746Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "MappingProfile.cs",
+              "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Application\\Services\\Mapping\\MappingProfile.cs",
+              "RelativeDocumentMoniker": "AutoEscola\\Application\\Services\\Mapping\\MappingProfile.cs",
+              "ToolTip": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Application\\Services\\Mapping\\MappingProfile.cs",
+              "RelativeToolTip": "AutoEscola\\Application\\Services\\Mapping\\MappingProfile.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAA0wCQAAAB5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T01:39:52.786Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "lesson.cs",
+              "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Models\\lesson.cs",
+              "RelativeDocumentMoniker": "AutoEscola\\Models\\lesson.cs",
+              "ToolTip": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Models\\lesson.cs",
+              "RelativeToolTip": "AutoEscola\\Models\\lesson.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAsAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T23:15:40.075Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "enrolled.cs",
+              "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Models\\enrolled.cs",
+              "RelativeDocumentMoniker": "AutoEscola\\Models\\enrolled.cs",
+              "ToolTip": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Models\\enrolled.cs",
+              "RelativeToolTip": "AutoEscola\\Models\\enrolled.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAsAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T23:15:34.456Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 52,
-              "Title": "ResponseQrPixAssasPayment.cs",
-              "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Application\\Dtos\\Assas\\AssasPayment\\ResponseQrPixAssasPayment.cs",
-              "RelativeDocumentMoniker": "AutoEscola\\Application\\Dtos\\Assas\\AssasPayment\\ResponseQrPixAssasPayment.cs",
-              "ToolTip": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Application\\Dtos\\Assas\\AssasPayment\\ResponseQrPixAssasPayment.cs",
-              "RelativeToolTip": "AutoEscola\\Application\\Dtos\\Assas\\AssasPayment\\ResponseQrPixAssasPayment.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAsAAAABAAAAAAAAAA==",
+              "Title": "20250923012202_NomeDaMigracao.cs",
+              "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Migrations\\20250923012202_NomeDaMigracao.cs",
+              "RelativeDocumentMoniker": "AutoEscola\\Migrations\\20250923012202_NomeDaMigracao.cs",
+              "ToolTip": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Migrations\\20250923012202_NomeDaMigracao.cs",
+              "RelativeToolTip": "AutoEscola\\Migrations\\20250923012202_NomeDaMigracao.cs",
+              "ViewState": "AgIAAM4AAAAAAAAAAAAWwOMAAAA2AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-18T15:17:14.439Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 55,
-              "Title": "CreateAssasCustomerDto.cs",
-              "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Application\\Dtos\\Assas\\AssasCustumer\\CreateAssasCustomerDto.cs",
-              "RelativeDocumentMoniker": "AutoEscola\\Application\\Dtos\\Assas\\AssasCustumer\\CreateAssasCustomerDto.cs",
-              "ToolTip": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Application\\Dtos\\Assas\\AssasCustumer\\CreateAssasCustomerDto.cs",
-              "RelativeToolTip": "AutoEscola\\Application\\Dtos\\Assas\\AssasCustumer\\CreateAssasCustomerDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAdAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-18T15:11:22.979Z"
+              "WhenOpened": "2025-12-02T23:15:29.279Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 53,
-              "Title": "ResponseAssasCustomerDto_1.cs",
-              "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Application\\Dtos\\Assas\\AssasCustumer\\ResponseAssasCustomerDto_1.cs",
-              "RelativeDocumentMoniker": "AutoEscola\\Application\\Dtos\\Assas\\AssasCustumer\\ResponseAssasCustomerDto_1.cs",
-              "ToolTip": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Application\\Dtos\\Assas\\AssasCustumer\\ResponseAssasCustomerDto_1.cs",
-              "RelativeToolTip": "AutoEscola\\Application\\Dtos\\Assas\\AssasCustumer\\ResponseAssasCustomerDto_1.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAASAAAAAAAAAA==",
+              "Title": "UserLesson.cs",
+              "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Domain\\Entities\\UserLesson.cs",
+              "RelativeDocumentMoniker": "AutoEscola\\Domain\\Entities\\UserLesson.cs",
+              "ToolTip": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Domain\\Entities\\UserLesson.cs",
+              "RelativeToolTip": "AutoEscola\\Domain\\Entities\\UserLesson.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBAAAAATAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-18T15:09:06.934Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 48,
-              "Title": "ResponseAssasPaymentDto.cs",
-              "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Application\\Dtos\\Assas\\AssasPayment\\ResponseAssasPaymentDto.cs",
-              "RelativeDocumentMoniker": "AutoEscola\\Application\\Dtos\\Assas\\AssasPayment\\ResponseAssasPaymentDto.cs",
-              "ToolTip": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Application\\Dtos\\Assas\\AssasPayment\\ResponseAssasPaymentDto.cs",
-              "RelativeToolTip": "AutoEscola\\Application\\Dtos\\Assas\\AssasPayment\\ResponseAssasPaymentDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAoAAAAWAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-18T15:09:02.217Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 46,
-              "Title": "ResponseQrCodePaymentDto.cs",
-              "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Application\\Dtos\\Payment\\ResponseQrCodePaymentDto.cs",
-              "RelativeDocumentMoniker": "AutoEscola\\Application\\Dtos\\Payment\\ResponseQrCodePaymentDto.cs",
-              "ToolTip": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Application\\Dtos\\Payment\\ResponseQrCodePaymentDto.cs",
-              "RelativeToolTip": "AutoEscola\\Application\\Dtos\\Payment\\ResponseQrCodePaymentDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-18T15:08:46.647Z"
+              "WhenOpened": "2025-12-02T23:14:24.047Z"
             },
             {
               "$type": "Document",
@@ -688,145 +802,457 @@
               "RelativeDocumentMoniker": "AutoEscola\\Domain\\Entities\\Enrolled.cs",
               "ToolTip": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Domain\\Entities\\Enrolled.cs",
               "RelativeToolTip": "AutoEscola\\Domain\\Entities\\Enrolled.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAUAAAAVAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwA8AAAAtAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-18T15:04:40.644Z"
+              "WhenOpened": "2025-12-02T23:13:03.391Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "CreditCardHolderInfo.cs",
-              "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Domain\\Models\\CreditCardHolderInfo.cs",
-              "RelativeDocumentMoniker": "AutoEscola\\Domain\\Models\\CreditCardHolderInfo.cs",
-              "ToolTip": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Domain\\Models\\CreditCardHolderInfo.cs",
-              "RelativeToolTip": "AutoEscola\\Domain\\Models\\CreditCardHolderInfo.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAUAAAAYAAAAAAAAAA==",
+              "DocumentIndex": 55,
+              "Title": "ResponseOrderDto.cs",
+              "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Application\\Dtos\\Order\\ResponseOrderDto.cs",
+              "RelativeDocumentMoniker": "AutoEscola\\Application\\Dtos\\Order\\ResponseOrderDto.cs",
+              "ToolTip": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Application\\Dtos\\Order\\ResponseOrderDto.cs",
+              "RelativeToolTip": "AutoEscola\\Application\\Dtos\\Order\\ResponseOrderDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAXAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-18T14:54:17.444Z"
+              "WhenOpened": "2025-12-02T23:12:37.979Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 57,
-              "Title": "ResponseModel.cs",
-              "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Domain\\Entities\\ResponseModel.cs",
-              "RelativeDocumentMoniker": "AutoEscola\\Domain\\Entities\\ResponseModel.cs",
-              "ToolTip": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Domain\\Entities\\ResponseModel.cs",
-              "RelativeToolTip": "AutoEscola\\Domain\\Entities\\ResponseModel.cs",
+              "DocumentIndex": 46,
+              "Title": "Auth.cs",
+              "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Api\\Controllers\\Auth.cs",
+              "RelativeDocumentMoniker": "AutoEscola\\Api\\Controllers\\Auth.cs",
+              "ToolTip": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Api\\Controllers\\Auth.cs",
+              "RelativeToolTip": "AutoEscola\\Api\\Controllers\\Auth.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAgwBoAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T22:54:26.985Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "ResponseOffSetPaginatorDto.cs",
+              "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Application\\Dtos\\Paginator\\ResponseOffSetPaginatorDto.cs",
+              "RelativeDocumentMoniker": "AutoEscola\\Application\\Dtos\\Paginator\\ResponseOffSetPaginatorDto.cs",
+              "ToolTip": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Application\\Dtos\\Paginator\\ResponseOffSetPaginatorDto.cs",
+              "RelativeToolTip": "AutoEscola\\Application\\Dtos\\Paginator\\ResponseOffSetPaginatorDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T22:51:56.042Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "ClassTeacher.cs",
+              "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Domain\\Entities\\ClassTeacher.cs",
+              "RelativeDocumentMoniker": "AutoEscola\\Domain\\Entities\\ClassTeacher.cs",
+              "ToolTip": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Domain\\Entities\\ClassTeacher.cs",
+              "RelativeToolTip": "AutoEscola\\Domain\\Entities\\ClassTeacher.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAYAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T23:42:07.222Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "ClassStudent.cs",
+              "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Domain\\Entities\\ClassStudent.cs",
+              "RelativeDocumentMoniker": "AutoEscola\\Domain\\Entities\\ClassStudent.cs",
+              "ToolTip": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Domain\\Entities\\ClassStudent.cs",
+              "RelativeToolTip": "AutoEscola\\Domain\\Entities\\ClassStudent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T23:40:08.916Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "DriverLicenseController.cs",
+              "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Api\\Controllers\\DriverLicenseController.cs",
+              "RelativeDocumentMoniker": "AutoEscola\\Api\\Controllers\\DriverLicenseController.cs",
+              "ToolTip": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Api\\Controllers\\DriverLicenseController.cs",
+              "RelativeToolTip": "AutoEscola\\Api\\Controllers\\DriverLicenseController.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-18T14:38:18.728Z"
+              "WhenOpened": "2025-11-29T16:26:41.847Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 41,
+              "DocumentIndex": 61,
+              "Title": "ClassDriving.cs",
+              "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Domain\\Entities\\ClassDriving.cs",
+              "RelativeDocumentMoniker": "AutoEscola\\Domain\\Entities\\ClassDriving.cs",
+              "ToolTip": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Domain\\Entities\\ClassDriving.cs",
+              "RelativeToolTip": "AutoEscola\\Domain\\Entities\\ClassDriving.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T00:55:50.169Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "IDriverLicenseRepository.cs",
+              "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Infra\\Data\\Repository\\Interfaces\\IDriverLicenseRepository.cs",
+              "RelativeDocumentMoniker": "AutoEscola\\Infra\\Data\\Repository\\Interfaces\\IDriverLicenseRepository.cs",
+              "ToolTip": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Infra\\Data\\Repository\\Interfaces\\IDriverLicenseRepository.cs",
+              "RelativeToolTip": "AutoEscola\\Infra\\Data\\Repository\\Interfaces\\IDriverLicenseRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T01:06:23.671Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "DriverLicenseServices.cs",
+              "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Application\\Services\\DriverLicenseServices.cs",
+              "RelativeDocumentMoniker": "AutoEscola\\Application\\Services\\DriverLicenseServices.cs",
+              "ToolTip": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Application\\Services\\DriverLicenseServices.cs",
+              "RelativeToolTip": "AutoEscola\\Application\\Services\\DriverLicenseServices.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T01:01:01.159Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 74,
+              "Title": "AutoEscolaContext.cs",
+              "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Models\\AutoEscolaContext.cs",
+              "RelativeDocumentMoniker": "AutoEscola\\Models\\AutoEscolaContext.cs",
+              "ToolTip": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Models\\AutoEscolaContext.cs",
+              "RelativeToolTip": "AutoEscola\\Models\\AutoEscolaContext.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAIA7wCsAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T01:00:10.72Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 76,
+              "Title": "GetAllClassEntitysDto.cs",
+              "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Application\\Dtos\\Class\\GetAllClassEntitysDto.cs",
+              "RelativeDocumentMoniker": "AutoEscola\\Application\\Dtos\\Class\\GetAllClassEntitysDto.cs",
+              "ToolTip": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Application\\Dtos\\Class\\GetAllClassEntitysDto.cs",
+              "RelativeToolTip": "AutoEscola\\Application\\Dtos\\Class\\GetAllClassEntitysDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T15:23:58.562Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "ResponseClassEntitysDto.cs",
+              "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Application\\Dtos\\Class\\ResponseClassEntitysDto.cs",
+              "RelativeDocumentMoniker": "AutoEscola\\Application\\Dtos\\Class\\ResponseClassEntitysDto.cs",
+              "ToolTip": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Application\\Dtos\\Class\\ResponseClassEntitysDto.cs",
+              "RelativeToolTip": "AutoEscola\\Application\\Dtos\\Class\\ResponseClassEntitysDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T14:54:40.447Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "ResponseClassDto.cs",
+              "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Application\\Dtos\\Class\\ResponseClassDto.cs",
+              "RelativeDocumentMoniker": "AutoEscola\\Application\\Dtos\\Class\\ResponseClassDto.cs",
+              "ToolTip": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Application\\Dtos\\Class\\ResponseClassDto.cs",
+              "RelativeToolTip": "AutoEscola\\Application\\Dtos\\Class\\ResponseClassDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T23:18:54.2Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "CreateClassTeacherDto.cs",
+              "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Application\\Dtos\\Class\\CreateClassTeacherDto.cs",
+              "RelativeDocumentMoniker": "AutoEscola\\Application\\Dtos\\Class\\CreateClassTeacherDto.cs",
+              "ToolTip": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Application\\Dtos\\Class\\CreateClassTeacherDto.cs",
+              "RelativeToolTip": "AutoEscola\\Application\\Dtos\\Class\\CreateClassTeacherDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T23:18:54.15Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 80,
+              "Title": "CreateClassTeacher.cs",
+              "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Application\\Dtos\\Class\\CreateClassTeacher.cs",
+              "RelativeDocumentMoniker": "AutoEscola\\Application\\Dtos\\Class\\CreateClassTeacher.cs",
+              "ToolTip": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Application\\Dtos\\Class\\CreateClassTeacher.cs",
+              "RelativeToolTip": "AutoEscola\\Application\\Dtos\\Class\\CreateClassTeacher.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T17:29:27.444Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 81,
+              "Title": "CreateClassStudent.cs",
+              "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Application\\Dtos\\Class\\CreateClassStudent.cs",
+              "RelativeDocumentMoniker": "AutoEscola\\Application\\Dtos\\Class\\CreateClassStudent.cs",
+              "ToolTip": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Application\\Dtos\\Class\\CreateClassStudent.cs",
+              "RelativeToolTip": "AutoEscola\\Application\\Dtos\\Class\\CreateClassStudent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T17:28:47.938Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "CreateClassDto.cs",
+              "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Application\\Dtos\\Class\\CreateClassDto.cs",
+              "RelativeDocumentMoniker": "AutoEscola\\Application\\Dtos\\Class\\CreateClassDto.cs",
+              "ToolTip": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Application\\Dtos\\Class\\CreateClassDto.cs",
+              "RelativeToolTip": "AutoEscola\\Application\\Dtos\\Class\\CreateClassDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T17:27:46.602Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "OrderRespository.cs",
+              "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Infra\\Data\\Repository\\OrderRespository.cs",
+              "RelativeDocumentMoniker": "AutoEscola\\Infra\\Data\\Repository\\OrderRespository.cs",
+              "ToolTip": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Infra\\Data\\Repository\\OrderRespository.cs",
+              "RelativeToolTip": "AutoEscola\\Infra\\Data\\Repository\\OrderRespository.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAowBgAAABZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T17:09:02.809Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "CustomerController.cs",
+              "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Api\\Controllers\\CustomerController.cs",
+              "RelativeDocumentMoniker": "AutoEscola\\Api\\Controllers\\CustomerController.cs",
+              "ToolTip": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Api\\Controllers\\CustomerController.cs",
+              "RelativeToolTip": "AutoEscola\\Api\\Controllers\\CustomerController.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAqwCMAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T23:47:34.874Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
               "Title": "Lesson.cs",
               "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Domain\\Entities\\Lesson.cs",
               "RelativeDocumentMoniker": "AutoEscola\\Domain\\Entities\\Lesson.cs",
               "ToolTip": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Domain\\Entities\\Lesson.cs",
               "RelativeToolTip": "AutoEscola\\Domain\\Entities\\Lesson.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAoAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T22:43:07.113Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "AutoEscolaContext.cs",
+              "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Infra\\Data\\Context\\AutoEscolaContext.cs",
+              "RelativeDocumentMoniker": "AutoEscola\\Infra\\Data\\Context\\AutoEscolaContext.cs",
+              "ToolTip": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Infra\\Data\\Context\\AutoEscolaContext.cs",
+              "RelativeToolTip": "AutoEscola\\Infra\\Data\\Context\\AutoEscolaContext.cs",
+              "ViewState": "AgIAAGkAAAAAAAAAAAAQwHsAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T22:42:10.101Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "UpdateOrderDto.cs",
+              "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Application\\Dtos\\Order\\UpdateOrderDto.cs",
+              "RelativeDocumentMoniker": "AutoEscola\\Application\\Dtos\\Order\\UpdateOrderDto.cs",
+              "ToolTip": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Application\\Dtos\\Order\\UpdateOrderDto.cs",
+              "RelativeToolTip": "AutoEscola\\Application\\Dtos\\Order\\UpdateOrderDto.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-18T14:38:16.925Z"
+              "WhenOpened": "2025-11-08T01:19:10.698Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
-              "Title": "CreditCard.cs",
-              "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Domain\\Models\\CreditCard.cs",
-              "RelativeDocumentMoniker": "AutoEscola\\Domain\\Models\\CreditCard.cs",
-              "ToolTip": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Domain\\Models\\CreditCard.cs",
-              "RelativeToolTip": "AutoEscola\\Domain\\Models\\CreditCard.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "DocumentIndex": 75,
+              "Title": "IAuthUser.cs",
+              "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Application\\Interfaces\\IAuthUser.cs",
+              "RelativeDocumentMoniker": "AutoEscola\\Application\\Interfaces\\IAuthUser.cs",
+              "ToolTip": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Application\\Interfaces\\IAuthUser.cs",
+              "RelativeToolTip": "AutoEscola\\Application\\Interfaces\\IAuthUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-18T14:38:15.795Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 21,
-              "Title": "Payment.cs",
-              "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Domain\\Entities\\Payment.cs",
-              "RelativeDocumentMoniker": "AutoEscola\\Domain\\Entities\\Payment.cs",
-              "ToolTip": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Domain\\Entities\\Payment.cs",
-              "RelativeToolTip": "AutoEscola\\Domain\\Entities\\Payment.cs",
-              "ViewState": "AgIAAA8AAAAAAAAAAAAAwAYAAAAVAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-18T01:16:46.21Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 49,
-              "Title": "appsettings.json",
-              "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Api\\appsettings.json",
-              "RelativeDocumentMoniker": "AutoEscola\\Api\\appsettings.json",
-              "ToolTip": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Api\\appsettings.json",
-              "RelativeToolTip": "AutoEscola\\Api\\appsettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAC2AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-10-18T01:11:14.239Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "PaymentController.cs",
-              "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Api\\Controllers\\PaymentController.cs",
-              "RelativeDocumentMoniker": "AutoEscola\\Api\\Controllers\\PaymentController.cs",
-              "ToolTip": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Api\\Controllers\\PaymentController.cs",
-              "RelativeToolTip": "AutoEscola\\Api\\Controllers\\PaymentController.cs",
-              "ViewState": "AgIAABsAAAAAAAAAAAAiwCwAAAAMAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-18T01:04:22.642Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 25,
-              "Title": "IPayment.cs",
-              "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Application\\Interfaces\\IPayment.cs",
-              "RelativeDocumentMoniker": "AutoEscola\\Application\\Interfaces\\IPayment.cs",
-              "ToolTip": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Application\\Interfaces\\IPayment.cs",
-              "RelativeToolTip": "AutoEscola\\Application\\Interfaces\\IPayment.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-18T01:04:11.396Z"
+              "WhenOpened": "2025-10-28T00:36:47.825Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 56,
+              "Title": "UpdateEnrolledDto.cs",
+              "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Application\\Dtos\\Enrolled\\UpdateEnrolledDto.cs",
+              "RelativeDocumentMoniker": "AutoEscola\\Application\\Dtos\\Enrolled\\UpdateEnrolledDto.cs",
+              "ToolTip": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Application\\Dtos\\Enrolled\\UpdateEnrolledDto.cs",
+              "RelativeToolTip": "AutoEscola\\Application\\Dtos\\Enrolled\\UpdateEnrolledDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T01:05:37.076Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "IEnrolled.cs",
+              "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Application\\Interfaces\\IEnrolled.cs",
+              "RelativeDocumentMoniker": "AutoEscola\\Application\\Interfaces\\IEnrolled.cs",
+              "ToolTip": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Application\\Interfaces\\IEnrolled.cs",
+              "RelativeToolTip": "AutoEscola\\Application\\Interfaces\\IEnrolled.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T00:47:21.12Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "CustomerRepository.cs",
+              "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Infra\\Data\\Repository\\CustomerRepository.cs",
+              "RelativeDocumentMoniker": "AutoEscola\\Infra\\Data\\Repository\\CustomerRepository.cs",
+              "ToolTip": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Infra\\Data\\Repository\\CustomerRepository.cs",
+              "RelativeToolTip": "AutoEscola\\Infra\\Data\\Repository\\CustomerRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T00:43:45.234Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Domain\\Entities\\User.cs",
+              "RelativeDocumentMoniker": "AutoEscola\\Domain\\Entities\\User.cs",
+              "ToolTip": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Domain\\Entities\\User.cs",
+              "RelativeToolTip": "AutoEscola\\Domain\\Entities\\User.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAwwBYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T00:41:13.413Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "DriverLicense.cs",
+              "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Domain\\Entities\\DriverLicense.cs",
+              "RelativeDocumentMoniker": "AutoEscola\\Domain\\Entities\\DriverLicense.cs",
+              "ToolTip": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Domain\\Entities\\DriverLicense.cs",
+              "RelativeToolTip": "AutoEscola\\Domain\\Entities\\DriverLicense.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwBkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T00:39:40.889Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "EnrolledRepository.cs",
+              "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Infra\\Data\\Repository\\EnrolledRepository.cs",
+              "RelativeDocumentMoniker": "AutoEscola\\Infra\\Data\\Repository\\EnrolledRepository.cs",
+              "ToolTip": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Infra\\Data\\Repository\\EnrolledRepository.cs",
+              "RelativeToolTip": "AutoEscola\\Infra\\Data\\Repository\\EnrolledRepository.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwB0AAABWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T00:26:13.099Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "IPaymentRepository.cs",
+              "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Infra\\Data\\Repository\\Interfaces\\IPaymentRepository.cs",
+              "RelativeDocumentMoniker": "AutoEscola\\Infra\\Data\\Repository\\Interfaces\\IPaymentRepository.cs",
+              "ToolTip": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Infra\\Data\\Repository\\Interfaces\\IPaymentRepository.cs",
+              "RelativeToolTip": "AutoEscola\\Infra\\Data\\Repository\\Interfaces\\IPaymentRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAcAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T00:25:53.132Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 77,
+              "Title": "IOrderRepository.cs",
+              "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Infra\\Data\\Repository\\Interfaces\\IOrderRepository.cs",
+              "RelativeDocumentMoniker": "AutoEscola\\Infra\\Data\\Repository\\Interfaces\\IOrderRepository.cs",
+              "ToolTip": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Infra\\Data\\Repository\\Interfaces\\IOrderRepository.cs",
+              "RelativeToolTip": "AutoEscola\\Infra\\Data\\Repository\\Interfaces\\IOrderRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T00:25:50.984Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "ResponseEnrolledDto.cs",
+              "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Application\\Dtos\\Enrolled\\ResponseEnrolledDto.cs",
+              "RelativeDocumentMoniker": "AutoEscola\\Application\\Dtos\\Enrolled\\ResponseEnrolledDto.cs",
+              "ToolTip": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Application\\Dtos\\Enrolled\\ResponseEnrolledDto.cs",
+              "RelativeToolTip": "AutoEscola\\Application\\Dtos\\Enrolled\\ResponseEnrolledDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAgAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T00:19:56.178Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "CreateEnrolledDto.cs",
+              "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Application\\Dtos\\Enrolled\\CreateEnrolledDto.cs",
+              "RelativeDocumentMoniker": "AutoEscola\\Application\\Dtos\\Enrolled\\CreateEnrolledDto.cs",
+              "ToolTip": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Application\\Dtos\\Enrolled\\CreateEnrolledDto.cs",
+              "RelativeToolTip": "AutoEscola\\Application\\Dtos\\Enrolled\\CreateEnrolledDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T00:19:29.866Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 78,
+              "Title": "AppDbContext-before.cs",
+              "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Infra\\Data\\Context\\AppDbContext-before.cs",
+              "RelativeDocumentMoniker": "AutoEscola\\Infra\\Data\\Context\\AppDbContext-before.cs",
+              "ToolTip": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Infra\\Data\\Context\\AppDbContext-before.cs",
+              "RelativeToolTip": "AutoEscola\\Infra\\Data\\Context\\AppDbContext-before.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T00:18:29.808Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
               "Title": "Customer.cs",
               "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Domain\\Entities\\Customer.cs",
               "RelativeDocumentMoniker": "AutoEscola\\Domain\\Entities\\Customer.cs",
               "ToolTip": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Domain\\Entities\\Customer.cs",
               "RelativeToolTip": "AutoEscola\\Domain\\Entities\\Customer.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-18T01:02:58.361Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 28,
+              "DocumentIndex": 40,
               "Title": "Order.cs",
               "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Domain\\Entities\\Order.cs",
               "RelativeDocumentMoniker": "AutoEscola\\Domain\\Entities\\Order.cs",
               "ToolTip": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Domain\\Entities\\Order.cs",
               "RelativeToolTip": "AutoEscola\\Domain\\Entities\\Order.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAoAAAAUAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAYAAAAVAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-18T01:02:37.091Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 24,
+              "DocumentIndex": 31,
               "Title": "OrderServices.cs",
               "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Application\\Services\\OrderServices.cs",
               "RelativeDocumentMoniker": "AutoEscola\\Application\\Services\\OrderServices.cs",
               "ToolTip": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Application\\Services\\OrderServices.cs",
               "RelativeToolTip": "AutoEscola\\Application\\Services\\OrderServices.cs",
-              "ViewState": "AgIAABMAAAAAAAAAAAAowCgAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAgwCQAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-18T01:00:52.179Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 26,
+              "DocumentIndex": 79,
               "Title": "IOrder.cs",
               "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Application\\Interfaces\\IOrder.cs",
               "RelativeDocumentMoniker": "AutoEscola\\Application\\Interfaces\\IOrder.cs",
@@ -838,19 +1264,19 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 26,
               "Title": "CreatePaymentDto.cs",
               "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Application\\Dtos\\Payment\\CreatePaymentDto.cs",
               "RelativeDocumentMoniker": "AutoEscola\\Application\\Dtos\\Payment\\CreatePaymentDto.cs",
               "ToolTip": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Application\\Dtos\\Payment\\CreatePaymentDto.cs",
               "RelativeToolTip": "AutoEscola\\Application\\Dtos\\Payment\\CreatePaymentDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAqwA0AAAADAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAUAAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-17T00:39:14.592Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 51,
+              "DocumentIndex": 71,
               "Title": "IAssas.cs",
               "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Application\\Interfaces\\IAssas.cs",
               "RelativeDocumentMoniker": "AutoEscola\\Application\\Interfaces\\IAssas.cs",
@@ -862,7 +1288,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 32,
               "Title": "AssasService.cs",
               "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Application\\Services\\Externals\\AssasService.cs",
               "RelativeDocumentMoniker": "AutoEscola\\Application\\Services\\Externals\\AssasService.cs",
@@ -870,61 +1296,35 @@
               "RelativeToolTip": "AutoEscola\\Application\\Services\\Externals\\AssasService.cs",
               "ViewState": "AgIAACcAAAAAAAAAAAAowDcAAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-17T00:16:14.407Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-17T00:16:14.407Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "UserServices.cs",
-              "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Application\\Services\\UserServices.cs",
-              "RelativeDocumentMoniker": "AutoEscola\\Application\\Services\\UserServices.cs",
-              "ToolTip": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Application\\Services\\UserServices.cs",
-              "RelativeToolTip": "AutoEscola\\Application\\Services\\UserServices.cs",
-              "ViewState": "AgIAAEcAAAAAAAAAAIAywFgAAAAsAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-17T00:05:51.971Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 66,
               "Title": "ResponsePaymentCreditCardDto.cs",
               "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Application\\Dtos\\Payment\\ResponsePaymentCreditCardDto.cs",
               "RelativeDocumentMoniker": "AutoEscola\\Application\\Dtos\\Payment\\ResponsePaymentCreditCardDto.cs",
               "ToolTip": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Application\\Dtos\\Payment\\ResponsePaymentCreditCardDto.cs",
               "RelativeToolTip": "AutoEscola\\Application\\Dtos\\Payment\\ResponsePaymentCreditCardDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAIAAAApAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAPAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-17T00:05:46.527Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 54,
-              "Title": "ICustomer.cs",
-              "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Application\\Interfaces\\ICustomer.cs",
-              "RelativeDocumentMoniker": "AutoEscola\\Application\\Interfaces\\ICustomer.cs",
-              "ToolTip": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Application\\Interfaces\\ICustomer.cs",
-              "RelativeToolTip": "AutoEscola\\Application\\Interfaces\\ICustomer.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA5AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-17T00:05:44.544Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 63,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Api\\Program.cs",
               "RelativeDocumentMoniker": "AutoEscola\\Api\\Program.cs",
               "ToolTip": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Api\\Program.cs",
               "RelativeToolTip": "AutoEscola\\Api\\Program.cs",
-              "ViewState": "AgIAAFQAAAAAAAAAAAAAAFcAAAAHAAAAAAAAAA==",
+              "ViewState": "AgIAAHQAAAAAAAAAAAAiwHwAAAAEAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-17T00:03:40.216Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-17T00:03:40.216Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 47,
+              "DocumentIndex": 67,
               "Title": "PayAssasPaymentDto.cs",
               "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Application\\Dtos\\Assas\\AssasPayment\\PayAssasPaymentDto.cs",
               "RelativeDocumentMoniker": "AutoEscola\\Application\\Dtos\\Assas\\AssasPayment\\PayAssasPaymentDto.cs",
@@ -933,19 +1333,6 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAARAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-16T23:39:57.532Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "PaymentServices.cs",
-              "DocumentMoniker": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Application\\Services\\PaymentServices.cs",
-              "RelativeDocumentMoniker": "AutoEscola\\Application\\Services\\PaymentServices.cs",
-              "ToolTip": "C:\\Users\\gabri\\source\\repos\\AutoEscola\\Api\\AutoEscola\\Application\\Services\\PaymentServices.cs",
-              "RelativeToolTip": "AutoEscola\\Application\\Services\\PaymentServices.cs",
-              "ViewState": "AgIAABYAAAAAAAAAAAAtwDAAAABOAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-16T23:39:43.336Z",
-              "EditorCaption": ""
             }
           ]
         }

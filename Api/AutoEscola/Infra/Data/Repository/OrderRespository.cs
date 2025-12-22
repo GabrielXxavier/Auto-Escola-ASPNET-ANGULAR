@@ -34,7 +34,7 @@ namespace AutoEscola.Infra.Data.Repository
         {
             var response = await GetForId(order.Id);
 
-            response.DateCreated = response.DateCreated;
+            response.DateCreated = order.DateCreated ?? response.DateCreated;
             response.ItemId = order.ItemId ?? response.ItemId;
             response.Status = order.Status ?? response.Status;
 
